@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="402.876"
+            width="462.675"
             height="8"
             fill="#858585"
           />
@@ -147,7 +147,7 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 3 mins
+        Other - 1 hr 49 mins
       </text>
     </g>
   
