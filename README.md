@@ -8,6 +8,7 @@
 <div align="center">
   <h1>Hey There, I’m n3dypop 👋</h1>
   <p><strong>Building TUI applications, CLI tools, and experimental projects.</strong></p>
+  <p>Portfolio: <a href="https://n3dypop.github.io/">n3dypop.github.io</a></p>
 </div>
 
 <h2>About Me</h2>
